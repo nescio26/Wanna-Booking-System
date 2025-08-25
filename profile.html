@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Profile - Wanna Bistro</title>
+
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+   <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+   <section class="flex">
+      <a href="home.html" class="logo">Wanna Bistro 🍽️</a>
+
+      <nav class="navbar">
+         <a href="home.html">Home</a>
+         <div class="dropdown">
+            <a href="menu.html" class="menu-btn">Menu</a>
+            <div class="dropdown-content">
+               <a href="category-malaysian.html">Malaysian</a>
+               <a href="category-western.html">Western</a>
+               <a href="category-drinks.html">Drinks</a>
+               <a href="category-desserts.html">Desserts</a>
+            </div>
+         </div>
+         <a href="orders.html">Orders</a>
+         <a href="about.html">About Us</a>
+         <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="icons">
+         <a href="search.html"><i class="fas fa-search"></i></a>
+         <a href="cart.html"><i class="fas fa-shopping-cart"></i><span>(2)</span></a>
+         <div id="user-btn" class="fas fa-user"></div>
+         <div id="menu-btn" class="fas fa-bars"></div>
+      </div>
+
+      <div class="profile">
+         <p class="name">John Doe</p>
+         <div class="flex">
+            <a href="profile.html" class="btn">Profile</a>
+            <a href="logout.html" onclick="return confirm('Logout from this website?');" class="delete-btn">Logout</a>
+         </div>
+      </div>
+   </section>
+</header>
+
+<section class="user-details">
+   <div class="user">
+      <img src="images/boy.png" alt="User Avatar">
+      <p><i class="fas fa-user"></i><span>John Doe</span></p>
+      <p><i class="fas fa-phone"></i><span>012-3456789</span></p>
+      <p><i class="fas fa-envelope"></i><span>johndoe@gmail.com</span></p>
+      <a href="update_profile.html" class="btn">Update Info</a>
+      <p class="address"><i class="fas fa-map-marker-alt"></i><span>123 Bukit Tiu, Machang</span></p>
+      <a href="update_address.html" class="btn">Update Address</a>
+   </div>
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

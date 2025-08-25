@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - Wanna Bistro 🍽️</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <section class="flex">
+    <a href="home.html" class="logo">Wanna Bistro 🍽️</a>
+    <nav class="navbar">
+      <a href="home.html">Home</a>
+      <div class="dropdown">
+        <a href="menu.html" class="menu-btn">Menu</a>
+        <div class="dropdown-content">
+          <a href="category-malaysian.html">Malaysian</a>
+          <a href="category-western.html">Western</a>
+          <a href="category-drinks.html">Drinks</a>
+          <a href="category-desserts.html">Desserts</a>
+        </div>
+      </div>
+      <a href="orders.html">Orders</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="icons">
+      <a href="search.html"><i class="fas fa-search"></i></a>
+      <a href="cart.html"><i class="fas fa-shopping-cart"></i><span>(2)</span></a>
+      <div id="user-btn" class="fas fa-user"></div>
+      <div id="menu-btn" class="fas fa-bars"></div>
+    </div>
+
+    <div class="profile">
+      <p class="name">Guest User</p>
+      <a href="login.html" class="btn">Login</a>
+    </div>
+  </section>
+</header>
+
+<div class="heading">
+  <h3>Checkout</h3>
+  <p><a href="home.html">Home</a> <span>/ Checkout</span></p>
+</div>
+
+<section class="checkout">
+  <h1 class="title">Order Summary</h1>
+
+  <form>
+    <div class="cart-items">
+      <h3>Cart Items</h3>
+      <p><span class="name">Nasi Lemak</span> <span class="price">RM12 x 2</span></p>
+      <p><span class="name">Satay</span> <span class="price">RM15 x 1</span></p>
+      <p class="grand-total"><span class="name">Grand Total:</span> <span class="price">RM39</span></p>
+      <a href="cart.html" class="btn">View Cart</a>
+    </div>
+
+    <div class="user-info">
+      <h3>Your Info</h3>
+      <p><i class="fas fa-user"></i><span>John Doe</span></p>
+      <p><i class="fas fa-phone"></i><span>012-3456789</span></p>
+      <p><i class="fas fa-envelope"></i><span>johndoe@email.com</span></p>
+      <a href="profile.html" class="btn">Update Info</a>
+
+      <h3>Delivery Address</h3>
+      <p><i class="fas fa-map-marker-alt"></i><span>123 Street, Machang</span></p>
+      <a href="address.html" class="btn">Update Address</a>
+
+      <select class="box" required>
+        <option disabled selected>Select Payment Method --</option>
+        <option>Cash on Delivery</option>
+        <option>Credit Card</option>
+        <option>Online Transfer</option>
+      </select>
+
+      <button type="button" class="btn" style="width:100%; background:var(--red); color:#fff;" onclick="alert('Payment Successful!')">Place Order</button>
+    </div>
+  </form>
+</section>
+
+<section class="contact">
+  <div class="footer-content">
+    <div class="footer-box">
+      <img src="images/email-icon.png" alt="Email Icon">
+      <h3>Our Email</h3>
+      <p><a href="mailto:wannabistro@gmail.com">wannabistro@gmail.com</a></p>
+    </div>
+    <div class="footer-box">
+      <img src="images/clock-icon.png" alt="Clock Icon">
+      <h3>Operational Hours</h3>
+      <p>12:00 PM - 10:00 PM</p>
+    </div>
+    <div class="footer-box">
+      <img src="images/map-icon.png" alt="Map Icon">
+      <h3>Our Address</h3>
+      <p>Bukit Tiu, Machang</p>
+    </div>
+    <div class="footer-box">
+      <img src="images/phone-icon.png" alt="Phone Icon">
+      <h3>Contact Us</h3>
+      <p><a href="tel:1234567890">123-456-7890</a></p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-credit">
+    &copy; <span>Syahmi</span> | All Rights Reserved!
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Home</title>
+   <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css" />
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+   <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+   <section class="flex">
+      <a href="home.html" class="logo">Wanna Bistro 🍽️</a>
+
+      <nav class="navbar">
+         <a href="home.html">Home</a>
+         <div class="dropdown">
+            <a href="menu.html" class="menu-btn">Menu</a>
+            <div class="dropdown-content">
+               <a href="category-malaysian.html">Malaysian</a>
+               <a href="category-western.html">Western</a>
+               <a href="category-drinks.html">Drinks</a>
+               <a href="category-desserts.html">Desserts</a>
+            </div>
+         </div>
+         <a href="orders.html">Orders</a>
+         <a href="about.html">About Us</a>
+         <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="icons">
+         <a href="search.html"><i class="fas fa-search"></i></a>
+         <a href="cart.html"><i class="fas fa-shopping-cart"></i><span>(0)</span></a>
+         <div id="user-btn" class="fas fa-user"></div>
+         <div id="menu-btn" class="fas fa-bars"></div>
+      </div>
+
+      <div class="profile">
+         <p class="name">Guest</p>
+         <div class="flex">
+            <a href="profile.html" class="btn">Profile</a>
+            <a href="home.html" class="delete-btn">Logout</a>
+         </div>
+      </div>
+   </section>
+</header>
+
+<section class="home-hero">
+   <div class="swiper hero-slider">
+      <div class="swiper-wrapper">
+         <div class="swiper-slide carousel">
+            <div class="details">
+               <h3>Nasi Lemak</h3>
+               <a href="menu.html" class="btn">See Menus</a>
+            </div>
+            <div class="picture">
+               <img src="images/Display-1.png" alt="Nasi Lemak">
+            </div>
+         </div>
+         <div class="swiper-slide carousel">
+            <div class="details">
+               <h3>Chicken Chop</h3>
+               <a href="menu.html" class="btn">See Menus</a>
+            </div>
+            <div class="picture">
+               <img src="images/Display-2.png" alt="Chicken Chop">
+            </div>
+         </div>
+         <div class="swiper-slide carousel">
+            <div class="details">
+               <h3>Spaghetti Bolognese</h3>
+               <a href="menu.html" class="btn">See Menus</a>
+            </div>
+            <div class="picture">
+               <img src="images/Display-3.png" alt="Spaghetti Bolognese">
+            </div>
+         </div>
+      </div>
+      <div class="swiper-pagination"></div>
+   </div>
+</section>
+
+<section class="category">
+   <h1 class="title">Food Category</h1>
+   <div class="box-container">
+      <a href="category-malaysian.html" class="box">
+         <img src="images/logo-1.png" alt="">
+         <h3>Malaysian</h3>
+      </a>
+      <a href="category-western.html" class="box">
+         <img src="images/logo-2.png" alt="">
+         <h3>Western</h3>
+      </a>
+      <a href="category-drinks.html" class="box">
+         <img src="images/logo-3.png" alt="">
+         <h3>Drinks</h3>
+      </a>
+      <a href="category-desserts.html" class="box">
+         <img src="images/logo-4.png" alt="">
+         <h3>Desserts</h3>
+      </a>
+   </div>
+</section>
+
+<section class="products">
+   <h1 class="title">Top Selling</h1>
+   <div class="box-container">
+      <div class="box">
+         <img src="uploaded_img/menu-7.png" alt="Spaghetti Aglio Olio">
+         <a href="category-western.html" class="cat">Western</a>
+         <div class="name">Spaghetti Aglio Olio</div>
+         <div class="flex"><div class="price"><span>RM</span>20</div></div>
+      </div>
+
+      <div class="box">
+         <img src="uploaded_img/Display-1.png" alt="Nasi Lemak">
+         <a href="category-malaysian.html" class="cat">Malaysian</a>
+         <div class="name">Nasi Lemak</div>
+         <div class="flex"><div class="price"><span>RM</span>10</div></div>
+      </div>
+
+      <div class="box">
+         <img src="uploaded_img/Display-3.png" alt="Spaghetti Bolognese">
+         <a href="category-western.html" class="cat">Western</a>
+         <div class="name">Spaghetti Bolognese</div>
+         <div class="flex"><div class="price"><span>RM</span>15</div></div>
+      </div>
+
+      <div class="box">
+         <img src="uploaded_img/menu-3.png" alt="Watermelon Juice">
+         <a href="category-drinks.html" class="cat">Drinks</a>
+         <div class="name">Watermelon Juice</div>
+         <div class="flex"><div class="price"><span>RM</span>6</div></div>
+      </div>
+
+      <div class="box">
+         <img src="uploaded_img/menu-4.png" alt="Mango Juice">
+         <a href="category-drinks.html" class="cat">Drinks</a>
+         <div class="name">Mango Juice</div>
+         <div class="flex"><div class="price"><span>RM</span>6</div></div>
+      </div>
+
+      <div class="box">
+         <img src="uploaded_img/menu-5.png" alt="Red Velvet Cake">
+         <a href="category-desserts.html" class="cat">Desserts</a>
+         <div class="name">Red Velvet Cake</div>
+         <div class="flex"><div class="price"><span>RM</span>15</div></div>
+      </div>
+   </div>
+
+   <div class="more-btn">
+      <a href="menu.html" class="btn">View All</a>
+   </div>
+</section>
+
+<section class="contact">
+   <div class="footer-content">
+      <div class="footer-box">
+         <img src="images/email-icon.png" alt="Email Icon">
+         <h3>Our Email</h3>
+         <p><a href="mailto:wannabistro@gmail.com">wannabistro@gmail.com</a></p>
+      </div>
+      <div class="footer-box">
+         <img src="images/clock-icon.png" alt="Clock Icon">
+         <h3>Operational Hours</h3>
+         <p>12:00 PM - 10:00 PM</p>
+      </div>
+      <div class="footer-box">
+         <img src="images/map-icon.png" alt="Map Icon">
+         <h3>Our Address</h3>
+         <p>Bukit Tiu, Machang</p>
+      </div>
+      <div class="footer-box">
+         <img src="images/phone-icon.png" alt="Phone Icon">
+         <h3>Contact Us</h3>
+         <p><a href="tel:1234567890">123-456-7890</a></p>
+      </div>
+   </div>
+</section>
+
+<footer class="footer">
+   <div class="footer-credit">
+      &copy; <span>Syahmi</span> | All Rights Reserved!
+   </div>
+</footer>
+
+<script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+<script src="js/script.js"></script>
+
+<script>
+var swiper = new Swiper(".hero-slider", {
+   loop:true,
+   grabCursor: true,
+   effect: "flip",
+   pagination: {
+      el: ".swiper-pagination",
+      clickable:true,
+   },
+});
+</script>
+
+</body>
+</html>

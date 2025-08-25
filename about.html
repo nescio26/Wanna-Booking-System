@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <section class="flex">
+        <a href="home.html" class="logo">Wanna Bistro 🍽️</a>
+
+        <nav class="navbar">
+            <a href="home.html">Home</a>
+            <div class="dropdown">
+                <a href="menu.html" class="menu-btn">Menu</a>
+                <div class="dropdown-content">
+                    <a href="category-malaysian.html">Malaysian</a>
+                    <a href="category-western.html">Western</a>
+                    <a href="category-drinks.html">Drinks</a> 
+                    <a href="category-desserts.html">Desserts</a>
+                </div>
+            </div>         
+            <a href="orders.html">Orders</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="icons">
+            <a href="search.html"><i class="fas fa-search"></i></a>
+            <a href="cart.html"><i class="fas fa-shopping-cart"></i><span>(1)</span></a>
+            <div id="user-btn" class="fas fa-user"></div>
+            <div id="menu-btn" class="fas fa-bars"></div>
+        </div>
+    </section>
+</header>
+
+<div class="heading">
+    <h3>About Us</h3>
+    <p><a href="home.html">Home</a> <span> / About</span></p>
+</div>
+
+<section class="about">
+    <div class="row">
+        <div class="image">
+            <img src="images/chef.png" alt="Chef">
+        </div>
+        <div class="content">
+            <h3>Why Choose Us?</h3>
+            <p>"At Wanna Bistro, we offer a diverse menu featuring the rich flavors of Malaysian cuisine, delicious Western dishes, tempting desserts, and refreshing drinks, all crafted to satisfy every craving and taste."</p>
+            <a href="menu.html" class="btn">Our Menu</a>
+        </div>
+    </div>
+</section>
+
+<section class="steps">
+    <h1 class="title">Simple Steps</h1>
+    <div class="box-container">
+        <div class="box">
+            <img src="images/step-1.png" alt="Choose Order">
+            <h3>Choose Your Order</h3>
+            <p>Select from our menu featuring Malaysian, Western, Desserts, and Drinks. Find the perfect meal for you!</p>
+        </div>
+        <div class="box">
+            <img src="images/step-2.png" alt="Fast Delivery">
+            <h3>Fast Delivery</h3>
+            <p>After you place your order and pay, we’ll ensure your food arrives quickly and fresh right to your door.</p>
+        </div>
+        <div class="box">
+            <img src="images/step-3.png" alt="Enjoy Food">
+            <h3>Enjoy Your Food</h3>
+            <p>Savor your delicious meal and experience the convenience and taste that we bring to you!</p>
+        </div>
+    </div>
+</section>
+
+<section class="reviews">
+    <h1 class="title">Customer's Reviews</h1>
+
+    <div class="swiper reviews-slider">
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+                <img src="images/bruno.png" alt="Bruno Mars">
+                <p>"The food was delicious, and delivery was super fast! I will definitely order again."</p>
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <h3>Bruno Mars</h3>
+            </div>
+
+            <div class="swiper-slide">
+                <img src="images/adele.png" alt="Adele">
+                <p>"I love the variety of options. From Malaysian dishes to desserts, everything is amazing!"</p>
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <h3>Adele</h3>
+            </div>
+
+            <div class="swiper-slide">
+                <img src="images/mnasir.png" alt="M. Nasir">
+                <p>"Quick delivery and fantastic food! Every meal is packed with flavor and fresh ingredients."</p>
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <h3>M. Nasir</h3>
+            </div>
+
+            <div class="swiper-slide">
+                <img src="images/siti.png" alt="Tok Ti">
+                <p>"I ordered for the first time, and it was an excellent experience. Highly recommend!"</p>
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <h3>Tok Ti</h3>
+            </div>
+
+        </div>
+        <div class="swiper-pagination"></div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-credit">
+        &copy; <span>Syahmi</span> | All Rights Reserved!
+    </div>
+</footer>
+
+<script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+<script src="js/script.js"></script>
+
+<script>
+    var swiper = new Swiper(".reviews-slider", {
+        loop: true,
+        grabCursor: true,
+        spaceBetween: 20,
+        pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
+        },
+        breakpoints: {
+            0: { slidesPerView: 1 },
+            700: { slidesPerView: 2 },
+            1024: { slidesPerView: 3 },
+        },
+    });
+</script>
+
+</body>
+</html>

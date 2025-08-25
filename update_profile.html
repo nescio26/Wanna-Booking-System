@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Update Profile - Wanna Bistro</title>
+   <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css" />
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+   <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+   <section class="flex">
+      <a href="home.html" class="logo">Wanna Bistro 🍽️</a>
+
+      <nav class="navbar">
+         <a href="home.html">Home</a>
+         <div class="dropdown">
+            <a href="menu.html" class="menu-btn">Menu</a>
+            <div class="dropdown-content">
+               <a href="category-malaysian.html">Malaysian</a>
+               <a href="category-western.html">Western</a>
+               <a href="category-drinks.html">Drinks</a>
+               <a href="category-desserts.html">Desserts</a>
+            </div>
+         </div>         
+         <a href="orders.html">Orders</a>
+         <a href="about.html">About Us</a>
+         <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="icons">
+         <a href="search.html"><i class="fas fa-search"></i></a>
+         <a href="cart.html"><i class="fas fa-shopping-cart"></i><span>(0)</span></a>
+         <div id="user-btn" class="fas fa-user"></div>
+         <div id="menu-btn" class="fas fa-bars"></div>
+      </div>
+
+      <div class="profile">
+         <p class="name">Admin</p>
+         <div class="flex">
+            <a href="profile.html" class="btn">Profile</a>
+            <a href="#" onclick="return confirm('Logout from this website?');" class="delete-btn">Logout</a>
+         </div>
+      </div>
+   </section>
+</header>
+
+<section class="form-container update-form">
+   <form action="#" method="post">
+       <h3>Update Profile</h3>
+       <input type="text" name="name" placeholder="Name" class="box" maxlength="50">
+       <input type="email" name="email" placeholder="Email" class="box" maxlength="50">
+       <input type="number" name="number" placeholder="Phone Number" class="box" maxlength="10">
+       <input type="password" name="old_pass" placeholder="Enter your old password" class="box" maxlength="50">
+       <input type="password" name="new_pass" placeholder="Enter your new password" class="box" maxlength="50">
+       <input type="password" name="confirm_pass" placeholder="Confirm your new password" class="box" maxlength="50">
+       <input type="submit" value="Update Now" class="btn">
+   </form>
+</section>
+
+<footer class="footer">
+   <div class="footer-credit">
+      &copy; <span>Syahmi</span> | All Rights Reserved!
+   </div>
+</footer>
+
+<script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Register - Wanna Bistro</title>
+   <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+   <section class="flex">
+      <a href="home.html" class="logo">Wanna Bistro 🍽️</a>
+      <nav class="navbar">
+         <a href="home.html">Home</a>
+         <a href="menu.html">Menu</a>
+         <a href="orders.html">Orders</a>
+         <a href="about.html">About Us</a>
+         <a href="contact.html">Contact</a>
+      </nav>
+   </section>
+</header>
+
+<section class="form-container">
+   <form action="home.html" method="post">
+      <h3>Register Now</h3>
+
+      <input type="text" name="name" required placeholder="Enter Your Name" class="box" maxlength="50">
+      <input type="email" name="email" required placeholder="Enter Your Email" class="box" maxlength="50">
+      <input type="number" name="number" required placeholder="Enter Your Phone Number" class="box" min="0" max="9999999999" maxlength="10">
+      <input type="password" name="pass" required placeholder="Enter Your Password" class="box" maxlength="50">
+      <input type="password" name="cpass" required placeholder="Confirm Your Password" class="box" maxlength="50">
+      <input type="submit" value="Register Now" class="btn">
+
+      <p>Already have an account? <a href="login.html">Login Now</a></p>
+   </form>
+
+   <!-- Optional error message (static demo) -->
+   <p class="error" style="display:none;">Sample error message here!</p>
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
